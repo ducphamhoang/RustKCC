@@ -33,7 +33,6 @@ Xem `kcc-cli --help`.
 - Chữ "n/N" trên cover từng tập chỉ gần đúng (PSNR cover ~33dB so với KCC) do rasterize font khác FreeType.
 - Resize/dither: khoảng 74% trang giống hệt từng byte so với KCC gốc (`REPORT.md`), phần còn lại khác byte nhưng vượt tiêu chí là PSNR ≥ 40dB, SSIM ≥ 0.98, thứ tự trang/kích thước ảnh khớp.
 - Một số tổ hợp cờ báo lỗi "chưa hỗ trợ": `--noquantize` hoặc `--force-png-rgb` với Kindle EPUB (xuất GIF). Phần GUI/gửi thiết bị bị bỏ (`kindle.py`, GUI, i18n, installer).
-- **Chưa có file LICENSE** (chờ chọn giấy phép; cần kiểm giấy phép của KCC gốc).
 - Bộ ảnh test không nằm trong repo (ảnh truyện có bản quyền). `tests/corpus.json` chỉ mô tả các case và option set; muốn chạy e2e phải tự dựng corpus từ ảnh của mình bằng `tools/make_corpus.py` (thư mục ảnh lấy từ biến môi trường `KCC_MANGA_ROOT`).
 
 ## Benchmark
@@ -62,3 +61,7 @@ Rust chỉ tốn khoảng 5–13% thời gian, 8–19% RAM, 5–10% CPU so với
 powershell -File tools\check_size.ps1                  # dọn cargo/work khi repo > 10GB
 ```
 `reference/kcc/` là bản KCC gốc (clone tag v13.0.4 từ GitHub, không nằm trong repo này).
+
+## Giấy phép
+
+ISC, giống KCC gốc (xem `LICENSE`, giữ nguyên thông báo bản quyền của các tác giả KCC). Các thư viện Rust phụ thuộc có giấy phép riêng của chúng.
