@@ -1,0 +1,11 @@
+target/
+work/
+.venv-ref/
+reference/kcc/
+target-*/
+reference/pillow-src/
+vendor/
+__pycache__/
+*.pyc
+.local/
+target-rel/

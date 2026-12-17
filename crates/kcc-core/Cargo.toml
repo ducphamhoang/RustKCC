@@ -1,0 +1,32 @@
+[package]
+name = "kcc-core"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+pdf-render = ["dep:hayro"]
+
+[dependencies]
+sevenz-rust = "0.6"
+tar = "0.4"
+rar-rs = "0.22"
+deunicode = "1"
+ab_glyph = "0.2"
+flate2 = "1"
+lopdf = { version = "0.48", default-features = false }
+hayro = { version = "0.10", optional = true }
+anyhow = "1"
+mozjpeg = "0.10"
+mozjpeg-sys = "2.2"
+webp = "0.3"
+image = { version = "0.25", default-features = false, features = ["png", "gif", "bmp", "tiff"] }
+png = "0.18"
+gif = "0.13"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+rayon = "1"
+natord = "1"
+uuid = { version = "1", features = ["v4"] }
+chrono = "0.4"
+unicode-normalization = "0.1.26"
+roxmltree = "0.21.3"
+rustfft = "6.4.1"

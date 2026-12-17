@@ -1,0 +1,12 @@
+[package]
+name = "kcc-cli"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+pdf-render = ["kcc-core/pdf-render"]
+
+[dependencies]
+kcc-core = { path = "../kcc-core" }
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }

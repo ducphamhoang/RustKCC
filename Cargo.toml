@@ -1,0 +1,8 @@
+[workspace]
+resolver = "2"
+members = ["crates/kcc-core", "crates/kcc-cli"]
+
+[profile.release]
+opt-level = 3
+debug = false
+lto = "thin"
