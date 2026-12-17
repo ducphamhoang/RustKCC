@@ -2,7 +2,7 @@
 
 ## Trạng thái hiện tại (2026-12-17) — release v0.1.0 đã phát hành
 - **Xong và khớp KCC gốc (e2e)**: EPUB/CBZ/PDF-out/MOBI (cần kindlegen), mọi profile, Scribe, webtoon, thư mục con/chương, ComicInfo, chia tập, fusion, lightnovel, forcepng, mozjpeg; đầu vào folder/cbz/zip/7z/rar/tar/pdf (PDF = tách ảnh bằng lopdf). 609/613 PASS + 4 KNOWN, 0 FAIL (trước khi thêm c23–c25, các case PDF mới đều PASS).
-- **Chưa làm / chưa kiểm**: chuyển EPUB-KFX sang .kfx bằng calibre (ngoài phạm vi KCC); render PDF (PDF có chữ/nhiều ảnh/mask/CCITT/CMYK: báo lỗi, c19 SKIP; MuPDF đã bỏ khỏi repo); ảnh PDF Indexed/CCITT/JPX/JBIG2 chưa kiểm; Linux/macOS chưa chạy (cả `--install-kindlegen` brew/Linux); RAR5 do WinRAR tạo/mã hoá/multi-volume chưa kiểm; file LICENSE chưa có (chờ chọn giấy phép).
+- **Chưa làm / chưa kiểm**: chuyển EPUB-KFX sang .kfx bằng calibre (ngoài phạm vi KCC); render PDF (PDF có chữ/nhiều ảnh/mask/CCITT/CMYK: báo lỗi, c19 SKIP; MuPDF đã bỏ khỏi repo); ảnh PDF Indexed/CCITT/JPX/JBIG2 chưa kiểm; Linux/macOS chưa chạy (cả `--install-kindlegen` brew/Linux); RAR5 do WinRAR tạo/mã hoá/multi-volume chưa kiểm.
 - Lệnh lấy số liệu: `tools/e2e.py`, `tools/bench.py`, `tools/mobi_check.py`, `tools/make_report.py`.
 
 ## Phạm vi / Non-goals (đã chốt với user)
